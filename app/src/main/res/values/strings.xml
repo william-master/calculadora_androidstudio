@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">calculadora</string>
+    <string name="txt1"> Calculadora</string>
+    <string name="txt2">Número: 1</string>
+    <string name="txt3">Número: 2</string>
+    <string name="txt4">Resultado:</string>
+    <string name="txtbotao">Adicionar</string>
+    <string name="txtbotaosub">Subtrair</string>
+
+</resources>
